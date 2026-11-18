@@ -23,7 +23,7 @@ NURSES = [
 PATIENTS = [
     ("Linda Williams", "Total assist", "Incontinent of B&B", "Enteral feeds, NPO", "DNR", "NKA"),
     ("Sherry Banks", "Mod assist", "Incontinent of bladder", "Mech soft NAS", "Full Code", "Statins"),
-    ("Bethany Carter", "Mod(toileting, bathing, mobility) min(eating)", "Continent", "Regular", "Full Code", "Penicillin")
+    ("Bethany Jones", "Mod(toileting, bathing, mobility) min(eating)", "Continent", "Regular", "Full Code", "Penicillin")
 ]
 
 # Assigned shifts using nurse number, patient number, what day the nurse has the patient, and the shift assigned
