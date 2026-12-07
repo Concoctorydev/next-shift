@@ -27,6 +27,7 @@ SECRET_KEY = os.environ.get('DJANGO_SECRET_KEY', 'dev-only-not-secret')
 DEBUG = os.environ.get('DJANGO_DEBUG') == 'True'
 SESSION_COOKIE_SECURE = not DEBUG
 CSRF_COOKIE_SECURE = not DEBUG
+SESSION_EXPIRE_AT_BROWSER_CLOSE = True
 
 ALLOWED_HOSTS = ['nextshift.concoctory.com', '127.0.0.1', 'localhost']
 
